@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "gpt-side-question",
+  "version": "0.0.1",
+  "content_scripts": [
+    {
+      "matches": ["*://chatgpt.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": ["*://chatgpt.com/*"],
+  "permissions": ["storage"]
+}
